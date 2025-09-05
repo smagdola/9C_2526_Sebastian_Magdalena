@@ -1,0 +1,12 @@
+#Code created by Sebastián Magdalena
+#9C 5-Sep-2025
+#Naming
+
+age=14
+my_name="Sebastián Magdalena"
+counter=0
+counter +=1
+print (counter)
+text1="Hi,"
+text2="my name is Sebastián"
+print (text1, text2)
